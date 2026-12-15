@@ -9,15 +9,18 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/808metal",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "808Metal",
       "name": "808 Metal",
-      "description": "TR-808 cymbal and hi-hat circuit model (six square oscillators, bandpass pair, three swing VCAs and highpass filters), after mjsyts' hardware-accurate model on scsynth.org, with tuning, filter, envelope and drive controls",
-      "tags": ["Drum", "Synth voice", "Hardware clone"]
+      "description": "[Drums] TR-808 cymbal and hi-hat circuit model (six square oscillators, bandpass pair, three swing VCAs and highpass filters), after mjsyts' hardware-accurate model on scsynth.org, with tuning, filter, envelope and drive controls",
+      "tags": [
+        "Drum",
+        "Hardware clone",
+        "Synth voice"
+      ]
     }
   ]
 }
